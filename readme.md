@@ -4,8 +4,7 @@
 
 I work at the intersection of artificial intelligence, industrial automation, manufacturing analytics and information security. My focus is turning operational data into useful, secure and practical digital solutions for manufacturing teams.
 
-[Portfolio website](https://karti-scl.github.io/) · [GitHub repositories](https://github.com/karti-SCL?tab=repositories)
-
+[Portfolio website](https://karti-scl.github.io/Profile/) 
 ---
 
 ## Areas of focus
